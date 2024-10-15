@@ -1,0 +1,251 @@
+8988af918ce63ea63abbdaf3b2b0c32d57e0c49d Pazartesi Eylül 17 00:00:00 2001
+Gönderen: Sarsilmazxx02 <Recocankaya@gmail.com>
+Tarih: 14 Ekim 2024 Pazartesi 10:56:15 +0300
+Konu: [PATCH 1/3] README.rst'yi güncelle
+
+OpenIBAN - Python IBAN kütüphanesi
+================================
+
+.. resim:: https://travis-ci.org/nathanIL/openiban.svg
+    :hedef: https://travis-ci.org/nathanIL/openiban
+
+OpenIBAN, çeşitli (şu anda yalnızca `openiban.com <https://openiban.com/>`_) IBAN'larla etkileşim kurmak için genel bir kütüphanedir
+sağlayıcılar.
+
+açık hat IBAN doğrulamasını kaydet
+
+.. kod bloğu:: python
+
+    openibanlib'den openiban'ı içe aktar
+    # Bir IBAN nesnesini başlatmayı deneyerek
+    >>> deneyin:
+            openiban.IBAN('TR51 0006 2000 1780 0006 6240 13')
+        IBANFormatValidationException hariç:
+            print("Geçersiz IBAN sağlandı")
+    # Veya statik bir yöntem kullanarak
+    >>> openiban.IBAN.format_validate('TR51 0006 2000 1780 0006 6240 13')
+    Doğru
+    ...
+
+Çevrimiçi (IBAN sağlayıcısı kullanılarak) doğrulama
+
+.. kod bloğu:: python
+
+    openibanlib.providers.OpenIBAN'dan OpenIBAN'ı içe aktar
+    ...
+
+Kurulum
+------------
+
+Basitçe kurmak için (yakında):
+
+.. kod bloğu:: bash
+
+    $ pip openiban-lib'i kurun
+---
+ BENİOKU.rst | 6 +++---
+ 1 dosya değiştirildi, 3 ekleme(+), 3 silme(-)
+
+diff --git a/README.rst b/README.rst
+dizin 202e0db..8681e18 100644
+--- a/README.rst
++++ b/README.rst
+@@ -7,18 +7,18 @@ OpenIBAN - Python IBAN kütüphanesi
+ OpenIBAN, çeşitli (şu anda yalnızca `openiban.com <https://openiban.com/>`_) IBAN'larla etkileşim kurmak için genel bir kütüphanedir
+ sağlayıcılar.
+ 
+-Çevrimdışı IBAN doğrulaması
++açık hat IBAN doğrulamasını kaydet
+ 
+ .. kod bloğu:: python
+ 
+     openibanlib'den openiban'ı içe aktar
+     # Bir IBAN nesnesini başlatmayı deneyerek
+     >>> deneyin:
+- openiban.IBAN('DE89370400440532013000')
++ openiban.IBAN('TR51 0006 2000 1780 0006 6240 13')
+         IBANFormatValidationException hariç:
+             print("Geçersiz IBAN sağlandı")
+     # Veya statik bir yöntem kullanarak
+- >>> openiban.IBAN.format_validate('DE89370400440532013000')
++ >>> openiban.IBAN.format_validate('TR51 0006 2000 1780 0006 6240 13')
+     Doğru
+     ...
+ 
+
+c51376640f585eb1cc0e179c99df18ade5e5af73 Pazartesi 17 Eylül 00:00:00 2001
+Gönderen: Sarsilmazxx02 <Recocankaya@gmail.com>
+Tarih: 14 Ekim 2024 Pazartesi 10:58:59 +0300
+Konu: [PATCH 2/3] README.rst'yi güncelle
+
+OpenIBAN - Python IBAN kütüphanesi
+================================
+
+.. resim:: https://travis-ci.org/nathanIL/openiban.svg
+    :target: https://travis-ci.org/nathanIL/TR51 0006 2000 1780 0006 6240 13 openiban
+
+OpenIBAN, çeşitli (şu anda yalnızca `openiban.com <https://openiban.com/>TR51 0006 2000 1780 0006 6240 13`_) IBAN'larla etkileşim kurmak için kullanılan genel bir kütüphanedir.
+sağlayıcılar.
+
+açık hat IBAN doğrulamasını kaydet
+
+.. kod bloğu:: python
+
+    openibanlib'den openiban'ı içe aktar
+    # Bir IBAN nesnesini başlatmayı deneyerek
+    >>> deneyin:TR51 0006 2000 1780 0006 6240 13
+            openiban.IBAN('TR51 0006 2000 1780 0006 6240 13')
+        IBANFormatValidationException hariç:
+            print("Geçersiz IBAN sağlandı")
+    # Veya statik bir yöntem kullanarak
+    >>> openiban.IBAN.format_validate('TR51 0006 2000 1780 0006 6240 13')
+    Doğru
+    ...
+
+Çevrimiçi (IBAN sağlayıcısı kullanılarak) doğrulama
+
+.. kod bloğu:: python
+
+    openibanlib.providers.OpenIBAN'dan OpenIBAN'ı içe aktar
+    ...
+
+Kurulum
+------------
+
+Basitçe kurmak için (yakında):
+
+..TR51 0006 2000 1780 0006 6240 13 kod bloğu:: bash
+
+    $ pip openiban-lib'i kurun
+---
+ README.rst | 8 ++++----
+ 1 dosya değiştirildi, 4 ekleme(+), 4 silme(-)
+
+diff --git a/README.rst b/README.rst
+dizin 8681e18..a7fb84b 100644
+--- a/README.rst
++++ b/README.rst
+@@ -2,9 +2,9 @@ OpenIBAN - Python IBAN kütüphanesi
+ ================================
+ 
+ .. resim:: https://travis-ci.org/nathanIL/openiban.svg
+- :hedef: https://travis-ci.org/nathanIL/openiban
++ :target: https://travis-ci.org/nathanIL/TR51 0006 2000 1780 0006 6240 13 openiban
+ 
+-OpenIBAN, çeşitli (şu anda yalnızca `openiban.com <https://openiban.com/>`_) IBAN'larla etkileşim kurmak için genel bir kütüphanedir
++OpenIBAN, çeşitli (şu anda yalnızca `openiban.com <https://openiban.com/>TR51 0006 2000 1780 0006 6240 13`_) IBAN'larla etkileşim kurmak için kullanılan genel bir kütüphanedir
+ sağlayıcılar.
+ 
+ açık hat IBAN doğrulamasını kaydet
+@@ -13,7 +13,7 @@ açık hat IBAN doğrulamasını kaydet
+ 
+     openibanlib'den openiban'ı içe aktar
+     # Bir IBAN nesnesini başlatmayı deneyerek
+- >>> şunu deneyin:
++ >>> deneyin:TR51 0006 2000 1780 0006 6240 13
+             openiban.IBAN('TR51 0006 2000 1780 0006 6240 13')
+         IBANFormatValidationException hariç:
+             print("Geçersiz IBAN sağlandı")
+@@ -34,6 +34,6 @@ Kurulum
+ 
+ Basitçe kurmak için (yakında):
+ 
+-.. kod bloğu:: bash
++..TR51 0006 2000 1780 0006 6240 13 kod bloğu:: bash
+ 
+     $ pip openiban-lib'i kurun
+
+4edd75ed94f0d35bb3e8c63ba3f109d90084cfd4 Pazartesi 17 Eylül 00:00:00 2001
+Gönderen: Sarsilmazxx02 <Recocankaya@gmail.com>
+Tarih: Çar, 16 Eki 2024 02:12:24 +0300
+Konu: [PATCH 3/3] python-publish.yml'yi oluşturun
+
+# Bu iş akışı, bir sürüm oluşturulduğunda Twine kullanarak bir Python Paketi yükleyecektir
+# Daha fazla bilgi için bkz: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-python#publishing-to-package-registries
+
+# Bu iş akışı GitHub tarafından onaylanmamış eylemleri kullanıyor.
+# Bunlar üçüncü bir tarafça sağlanır ve aşağıdakiler tarafından yönetilir:
+# ayrı hizmet şartları, gizlilik politikası ve destek
+# dokümantasyon.
+
+isim: Python Paketini Yükle
+
+Açık:
+  serbest bırakmak:
+    türleri: [yayınlandı]
+
+izinler:
+  içerikler: oku
+
+işler:
+  dağıtmak:
+
+    çalışır: ubuntu-latest
+
+    adımlar:
+    - kullanımlar: actions/checkout@v4
+    - isim: Python'u kurun
+      kullanımlar: actions/setup-python@v3
+      ile:
+        python sürümü: '3.x'
+    - name: Bağımlılıkları yükle
+      koş: |
+        python -m pip kurulum --yükseltme pip
+        pip kurulum yapı
+    - isim: Paket oluştur
+      çalıştır: python -m build
+    - isim: Paketi yayınla
+      kullanımlar: pypa/gh-action-pypi-publish@27b31702a0e7fc50959f5ad993c78deac1bdfc29
+      ile:
+        kullanıcı: __token__
+        şifre: ${{ secrets.PYPI_API_TOKEN }}
+---
+ .github/workflows/python-publish.yml | 39 ++++++++++++++++++++++++++++
+ 1 dosya değiştirildi, 39 ekleme(+)
+ 100644 modunu oluştur .github/workflows/python-publish.yml
+
+diff --git a/.github/workflows/python-publish.yml b/.github/workflows/python-publish.yml
+yeni dosya modu 100644
+dizin 0000000..b7a704b
+--- /dev/null
++++ b/.github/iş akışları/python-publish.yml
+@@ -0,0 +1,39 @@
++# Bu iş akışı, bir sürüm oluşturulduğunda Twine kullanarak bir Python Paketi yükleyecektir
++# Daha fazla bilgi için bkz: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-python#publishing-to-package-registries
++
++# Bu iş akışı GitHub tarafından onaylanmamış eylemleri kullanıyor.
++# Bunlar üçüncü bir tarafça sağlanır ve aşağıdakiler tarafından yönetilir:
++# ayrı hizmet şartları, gizlilik politikası ve destek
++# belgeler.
++
++name: Python Paketini Yükle
++
++üzerinde:
++ yayınla:
++ türleri: [yayınlandı]
++
++izinler:
++ içerikler: okundu
++
++işler:
++ dağıt:
++
++ çalışır: ubuntu-latest
++
++ adımlar:
++ - kullanımlar: actions/checkout@v4
++ - adı: Python'u kurun
++ kullanımlar: actions/setup-python@v3
++ ile:
++ python sürümü: '3.x'
++ - name: Bağımlılıkları yükle
++ çalıştır: |
++ python -m pip kurulum --yükseltme pip
++ pip kurulum derlemesi
++ - adı: Paket oluştur
++ çalıştır: python -m build
++ - adı: Paketi yayınla
++ kullanımlar: pypa/gh-action-pypi-publish@27b31702a0e7fc50959f5ad993c78deac1bdfc29
++ ile:
++ kullanıcı: __token__
++ şifre: ${{ secrets.PYPI_API_TOKEN }}
